@@ -50,7 +50,7 @@ CP352005_68XXXXXXX-X/
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Assignment 1: Introduction to Network Topology | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01/) |
-| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
+| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟡 In Progress | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
 | **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
 
 ### 2. งานปฏิบัติการ (Laboratory)
@@ -62,7 +62,7 @@ CP352005_68XXXXXXX-X/
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
 | :---: | :--- | :---: | :---: | :---: |
-| 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟢 Completed | [ดูใบประกาศ](CERTIFICATE/) |
+| 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | ⚪ Not Started  | [ดูใบประกาศ](CERTIFICATE/) |
 
 *หมายเหตุสถานะ: 🟢 Completed (ส่งแล้ว) | 🟡 In Progress / Pending (กำลังดำเนินการ) | ⚪ Not Started (ยังไม่เริ่ม)*
 
