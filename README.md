@@ -56,7 +56,7 @@ CP352005_68XXXXXXX-X/
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟡 In Progress | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟢 Completed  | [ดูงานในโฟลเดอร์](LABORATORY/) |
 | **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
